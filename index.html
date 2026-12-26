@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Get Paid to Watch Netflix — Content Reviewer Jobs</title>
+<meta name="description" content="Earn $22-30/hour as a Netflix Content Reviewer. Work from home, flexible hours, no experience required." />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23E50914'/><text x='16' y='24' font-family='Arial Black,Arial,sans-serif' font-size='22' font-weight='900' fill='white' text-anchor='middle'>N</text></svg>" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --netflix-red: #E50914;
+    --netflix-red-dark: #B20710;
+    --netflix-black: #141414;
+    --netflix-dark: #181818;
+    --netflix-card: #232323;
+    --text-primary: #ffffff;
+    --text-secondary: #b3b3b3;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--netflix-black);
+    color: var(--text-primary);
+    line-height: 1.6;
+  }
+
+  /* ---------- NAV ---------- */
+  .nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 5%;
+    background: linear-gradient(to bottom, rgba(0,0,0,.85), rgba(0,0,0,0));
+    transition: background .3s ease;
+  }
+  .nav.scrolled { background: rgba(20,20,20,.95); box-shadow: 0 2px 12px rgba(0,0,0,.6); }
+  .nav .logo { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; background: var(--netflix-red); border-radius: 8px; color: #fff; font-weight: 900; font-size: 24px; font-family: Arial, Helvetica, sans-serif; text-decoration: none; }
+  .nav-cta {
+    background: var(--netflix-red);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: .95rem;
+    padding: 9px 22px;
+    border-radius: 4px;
+    transition: background .2s ease, transform .2s ease;
+  }
+  .nav-cta:hover { background: var(--netflix-red-dark); transform: scale(1.03); }
+
+  /* ---------- HERO ---------- */
+  .hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+    padding: 120px 5% 80px;
+  }
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    /* Netflix originals-style artwork collage */
+    background-image: url('https://image.tmdb.org/t/p/original/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg');
+    background-size: cover;
+    background-position: center top;
+    filter: brightness(.4);
+    transform: scale(1.05);
+  }
+  .hero-fade {
+    position: absolute; inset: 0;
+    background:
+      linear-gradient(to bottom, rgba(0,0,0,.6) 0%, rgba(20,20,20,.35) 40%, rgba(20,20,20,1) 100%),
+      radial-gradient(ellipse at center, transparent 0%, rgba(0,0,0,.55) 100%);
+  }
+  .hero-content { position: relative; z-index: 2; max-width: 820px; }
+
+  .hero-badge {
+    display: inline-block;
+    background: rgba(229,9,20,.15);
+    border: 1px solid var(--netflix-red);
+    color: #ff5a62;
+    font-weight: 700;
+    font-size: .85rem;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    padding: 7px 18px;
+    border-radius: 999px;
+    margin-bottom: 28px;
+  }
+  .hero h1 {
+    font-family: 'Archivo Black', 'Inter', sans-serif;
+    font-size: clamp(2.4rem, 6vw, 4.5rem);
+    line-height: 1.08;
+    margin-bottom: 20px;
+    text-shadow: 0 4px 30px rgba(0,0,0,.8);
+  }
+  .hero h1 .red { color: var(--netflix-red); }
+  .hero .subtitle {
+    font-size: clamp(1.05rem, 2.2vw, 1.4rem);
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 12px;
+  }
+  .hero .tagline {
+    color: var(--text-secondary);
+    font-size: clamp(.95rem, 1.8vw, 1.1rem);
+    margin-bottom: 36px;
+  }
+  .btn-primary {
+    display: inline-block;
+    background: var(--netflix-red);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.15rem;
+    padding: 16px 44px;
+    border-radius: 4px;
+    transition: background .2s ease, transform .2s ease, box-shadow .2s ease;
+    box-shadow: 0 8px 24px rgba(229,9,20,.35);
+  }
+  .btn-primary:hover { background: var(--netflix-red-dark); transform: translateY(-2px); box-shadow: 0 12px 32px rgba(229,9,20,.5); }
+  .hero-note {
+    margin-top: 20px;
+    color: var(--text-secondary);
+    font-size: .9rem;
+  }
+  .hero-note .dot { color: var(--netflix-red); margin: 0 10px; }
+
+  /* ---------- SECTIONS ---------- */
+  section { padding: 90px 5%; max-width: 1150px; margin: 0 auto; }
+  .section-title {
+    font-family: 'Archivo Black', 'Inter', sans-serif;
+    font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+    text-align: center;
+    margin-bottom: 14px;
+  }
+  .section-sub {
+    text-align: center;
+    color: var(--text-secondary);
+    max-width: 620px;
+    margin: 0 auto 56px;
+    font-size: 1.05rem;
+  }
+
+  /* Benefits cards */
+  .benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 22px;
+  }
+  .card {
+    background: var(--netflix-card);
+    border-radius: 10px;
+    padding: 34px 26px;
+    text-align: center;
+    border: 1px solid #2f2f2f;
+    transition: transform .25s ease, border-color .25s ease;
+  }
+  .card:hover { transform: translateY(-6px); border-color: var(--netflix-red); }
+  .card .icon { font-size: 2.6rem; margin-bottom: 16px; display: block; }
+  .card h3 { font-size: 1.25rem; margin-bottom: 10px; }
+  .card h3 .red { color: var(--netflix-red); }
+  .card p { color: var(--text-secondary); font-size: .95rem; }
+
+  /* Duties list */
+  .duties {
+    background: linear-gradient(180deg, rgba(229,9,20,.06), transparent);
+    border-radius: 16px;
+    padding: 60px 6%;
+  }
+  .duties-list {
+    list-style: none;
+    max-width: 640px;
+    margin: 0 auto;
+    display: grid;
+    gap: 18px;
+  }
+  .duties-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    background: var(--netflix-dark);
+    border: 1px solid #2f2f2f;
+    padding: 18px 22px;
+    border-radius: 8px;
+    font-size: 1.02rem;
+  }
+  .duties-list .check {
+    flex-shrink: 0;
+    width: 26px; height: 26px;
+    background: var(--netflix-red);
+    color: #fff;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: .85rem;
+    margin-top: 2px;
+  }
+
+  /* Requirements */
+  .req-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .req-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: var(--netflix-dark);
+    border: 1px solid #2f2f2f;
+    padding: 18px 20px;
+    border-radius: 8px;
+    font-size: .98rem;
+  }
+  .req-item span.dot {
+    flex-shrink: 0;
+    width: 10px; height: 10px;
+    background: var(--netflix-red);
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(229,9,20,.8);
+  }
+
+  /* CTA band */
+  .cta-band {
+    text-align: center;
+    background:
+      linear-gradient(rgba(0,0,0,.72), rgba(0,0,0,.72)),
+      url('https://image.tmdb.org/t/p/original/iHSwvRVsRyxpX7FE7GbviaDvgGZ.jpg') center/cover no-repeat;
+    border-radius: 16px;
+    padding: 80px 6%;
+    max-width: 1150px;
+    margin: 0 auto 90px;
+  }
+  .cta-band h2 {
+    font-family: 'Archivo Black', 'Inter', sans-serif;
+    font-size: clamp(1.7rem, 4vw, 2.6rem);
+    margin-bottom: 16px;
+  }
+  .cta-band p { color: var(--text-secondary); font-size: 1.1rem; margin-bottom: 34px; }
+
+  /* Footer */
+  footer {
+    text-align: center;
+    padding: 40px 5% 50px;
+    border-top: 1px solid #2a2a2a;
+    color: var(--text-secondary);
+    font-size: .9rem;
+  }
+  footer .foot-logo { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; background: var(--netflix-red); border-radius: 6px; color: #fff; font-weight: 900; font-size: 18px; font-family: Arial, Helvetica, sans-serif; margin-bottom: 14px; }
+  footer .disclaimer { margin-top: 10px; font-size: .62rem; color: #4a4a4a; opacity: .55; letter-spacing: .02em; }
+
+  @media (max-width: 600px) {
+    .nav .logo { width: 32px; height: 32px; font-size: 19px; }
+    section { padding: 64px 6%; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <a href="#top" aria-label="Home" class="logo">N</a>
+  <a href="https://linkthem.net/?offer_id=4010&aff_id=184516" class="nav-cta">Apply Now</a>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-bg"></div>
+  <div class="hero-fade"></div>
+  <div class="hero-content">
+    <span class="hero-badge">★ Now Hiring — Content Reviewers</span>
+    <h1>Get Paid to <span class="red">Watch</span> Netflix</h1>
+    <p class="subtitle">Earn $22–30/hour as a Content Reviewer</p>
+    <p class="tagline">Join thousands of show lovers getting paid to binge, tag, and review the world's best entertainment.</p>
+    <a href="#apply" class="btn-primary">Apply Now</a>
+    <p class="hero-note">Limited positions available <span class="dot">•</span> No experience required</p>
+  </div>
+</header>
+
+<main>
+  <section>
+    <h2 class="section-title">Why Become a Netflix Content Reviewer?</h2>
+    <p class="section-sub">Everything you need to turn your watchlist into a paycheck.</p>
+    <div class="benefits-grid">
+      <div class="card">
+        <span class="icon">💰</span>
+        <h3><span class="red">$22–30</span>/Hour</h3>
+        <p>Competitive pay for watching the shows and movies you already love.</p>
+      </div>
+      <div class="card">
+        <span class="icon">🏠</span>
+        <h3>Work From Home</h3>
+        <p>Fully remote position available in 20+ countries worldwide.</p>
+      </div>
+      <div class="card">
+        <span class="icon">⏰</span>
+        <h3>Flexible Hours</h3>
+        <p>Review content on your own schedule — binge anytime, anywhere.</p>
+      </div>
+      <div class="card">
+        <span class="icon">🍿</span>
+        <h3>Early Access</h3>
+        <p>Stream episodes and films before they're released to the public.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="duties">
+      <h2 class="section-title">What You'll Do</h2>
+      <p class="section-sub">A typical week in the life of a Netflix Content Reviewer.</p>
+      <ul class="duties-list">
+        <li><span class="check">✓</span> Watch and analyze Netflix series, films, and documentaries</li>
+        <li><span class="check">✓</span> Provide detailed feedback on pacing, story, and content quality</li>
+        <li><span class="check">✓</span> Rate and tag shows for metadata, ratings, and recommendations</li>
+        <li><span class="check">✓</span> Identify emerging trends and standout original content</li>
+        <li><span class="check">✓</span> Write comprehensive reviews and viewer-experience summaries</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">Requirements</h2>
+    <p class="section-sub">If this sounds like you, we want to hear from you.</p>
+    <div class="req-grid">
+      <div class="req-item"><span class="dot"></span> Passion for TV, film, and discovering new stories</div>
+      <div class="req-item"><span class="dot"></span> Strong analytical and viewing skills</div>
+      <div class="req-item"><span class="dot"></span> Excellent written communication</div>
+      <div class="req-item"><span class="dot"></span> Reliable high-speed internet connection</div>
+      <div class="req-item"><span class="dot"></span> A Netflix subscription or compatible device</div>
+      <div class="req-item"><span class="dot"></span> Ability to meet weekly review deadlines</div>
+    </div>
+  </section>
+
+  <section class="cta-band" id="apply">
+    <h2>Ready to Start Your Dream Job?</h2>
+    <p>Join our team of content reviewers and get paid to<br />binge your favorite shows and discover new originals.</p>
+    <a href="https://linkthem.net/?offer_id=4010&aff_id=184516" class="btn-primary">Apply Now</a>
+  </section>
+</main>
+
+<footer>
+  <span class="foot-logo" aria-hidden="true">N</span>
+  <p>StreamWatch Reviewer Program © 2026</p>
+  <p class="disclaimer">This is an independent promotional website. Not affiliated with, endorsed by, or sponsored by Netflix, Inc. All trademarks belong to their respective owners.</p>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 40);
+  }, { passive: true });
+</script>
+
+</body>
+</html>
